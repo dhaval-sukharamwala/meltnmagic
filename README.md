@@ -1,4 +1,4 @@
-# MeltnMagic — Brand Identity
+# MeltnMagic - Brand Identity
 
 A little sweetness, a whole lot of happiness! 🍫
 
