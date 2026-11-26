@@ -1,2 +1,9 @@
-# meltnmagic
-A playful chocolate brand identity featuring logo design, visual guidelines, custom illustrations, mascots and packaging design.
+# MeltnMagic — Brand Identity
+
+A little sweetness, a whole lot of happiness! 🍫
+
+A playful chocolate brand identity celebrating handcrafted treats through logo design, colours, illustrations and packaging.
+
+**Project:** Brand Identity & Packaging Design
+
+**Designer:** Dhaval Sukharamwala
